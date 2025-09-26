@@ -1,8 +1,7 @@
 public class Main {
     public static void main(String[] args) {
 
-        System.out.println("demo git");
-        System.out.println("dasdsadg");
+
         System.out.println("Hello Again");
     }
 }
